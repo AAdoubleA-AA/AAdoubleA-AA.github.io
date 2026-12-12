@@ -1,0 +1,17 @@
+:root { --bg: #11151d; --ink: #e8ebf1; --soft: #a3adbd; --line: #2a3242; --blue: #6db3ff; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.7 "Leelawadee UI", "Noto Sans Thai", "Segoe UI", system-ui, sans-serif; }
+main, footer { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+main { padding-top: 4rem; }
+h1 { font-size: 2.2rem; line-height: 1.25; margin: 0 0 .75rem; text-wrap: balance; }
+h2 { font-size: 1.25rem; line-height: 1.4; margin: 2.5rem 0 .5rem; }
+p, li { max-width: 65ch; }
+ul { padding-left: 1.25rem; }
+li { margin: .35rem 0; }
+.lead { font-size: 1.15rem; }
+.soft { color: var(--soft); }
+a { color: var(--blue); text-underline-offset: .2em; }
+a:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+hr { border: 0; border-top: 1px solid var(--line); margin: 3.5rem 0; }
+footer { border-top: 1px solid var(--line); margin-top: 4rem; padding-top: 1.5rem; padding-bottom: 3rem; color: var(--soft); font-size: .95rem; }
+footer a { display: inline-block; margin-right: 1.25rem; }
