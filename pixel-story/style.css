@@ -1,0 +1,26 @@
+@font-face { font-family: "Chakra Petch"; font-weight: 600; font-display: swap; src: url("ChakraPetch-SemiBold.ttf"); } /* Cadson Demak, SIL Open Font License 1.1 */
+:root { --bg: #20102a; --deep: #170a20; --ink: #fff3dc; --soft: #cdb6c4; --line: #51304f; --red: #e8506a; --gold: #ffc34d; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.75 "Leelawadee UI", "Noto Sans Thai", "Segoe UI", system-ui, sans-serif; }
+h1, h2, h3, nav { font-family: "Chakra Petch", "Leelawadee UI", "Noto Sans Thai", sans-serif; font-weight: 600; }
+header, main, footer { max-width: 68rem; margin: 0 auto; padding: 0 1.25rem; }
+header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 2rem; padding-top: 1.25rem; padding-bottom: 1.25rem; }
+.brand { display: flex; align-items: center; gap: .75rem; color: var(--ink); text-decoration: none; font-size: 1.15rem; }
+.brand img { width: 44px; height: 44px; }
+nav { display: flex; flex-wrap: wrap; gap: .25rem 1.5rem; }
+h1 { font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.2; margin: 2.5rem 0 1rem; max-width: 20ch; text-wrap: balance; }
+h2 { font-size: 1.5rem; line-height: 1.35; margin: 3.5rem 0 .75rem; }
+h3 { font-size: 1.1rem; margin: 1.75rem 0 .25rem; color: var(--gold); }
+p, li { max-width: 66ch; }
+p { margin: .5rem 0 1rem; }
+ul, ol { padding-left: 1.3rem; } li { margin: .4rem 0; }
+.lead { font-size: 1.2rem; line-height: 1.65; } .soft { color: var(--soft); }
+a { color: var(--gold); text-underline-offset: .2em; } a:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+.film { display: grid; grid-template-columns: repeat(4, 1fr); margin: 2.5rem 0 .75rem; border: 6px solid var(--deep); outline: 2px solid var(--red); }
+.film img { display: block; width: 100%; height: auto; }
+.note { background: var(--deep); border-left: 6px solid var(--gold); padding: 1rem 1.25rem; max-width: 70ch; }
+.note p { margin: 0; }
+section[lang=th] { border-top: 2px solid var(--line); margin-top: 4rem; }
+footer { border-top: 2px solid var(--line); margin-top: 4rem; padding-top: 1.5rem; padding-bottom: 3rem; }
+footer a { display: inline-block; margin-right: 1.5rem; }
+@media (max-width: 640px) { .film { grid-template-columns: 1fr 1fr; } }
